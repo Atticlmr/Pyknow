@@ -1,0 +1,223 @@
+{
+  "schema": "pyknow.ir.v1",
+  "nodes": [
+    {
+      "id": "file:app/__init__.py",
+      "kind": "file",
+      "label": "__init__.py",
+      "path": "app/__init__.py",
+      "parent": "",
+      "line": 1
+    },
+    {
+      "id": "file:app/main.py",
+      "kind": "file",
+      "label": "main.py",
+      "path": "app/main.py",
+      "parent": "",
+      "line": 1
+    },
+    {
+      "id": "file:app/models/__init__.py",
+      "kind": "file",
+      "label": "__init__.py",
+      "path": "app/models/__init__.py",
+      "parent": "",
+      "line": 1
+    },
+    {
+      "id": "file:app/models/user.py",
+      "kind": "file",
+      "label": "user.py",
+      "path": "app/models/user.py",
+      "parent": "",
+      "line": 1
+    },
+    {
+      "id": "file:app/services/__init__.py",
+      "kind": "file",
+      "label": "__init__.py",
+      "path": "app/services/__init__.py",
+      "parent": "",
+      "line": 1
+    },
+    {
+      "id": "file:app/services/user_service.py",
+      "kind": "file",
+      "label": "user_service.py",
+      "path": "app/services/user_service.py",
+      "parent": "",
+      "line": 1
+    },
+    {
+      "id": "func:app.main.handler",
+      "kind": "function",
+      "label": "handler()",
+      "path": "app/main.py",
+      "parent": "file:app/main.py",
+      "line": 5
+    },
+    {
+      "id": "func:app.main.validate_request",
+      "kind": "function",
+      "label": "validate_request()",
+      "path": "app/main.py",
+      "parent": "file:app/main.py",
+      "line": 12
+    },
+    {
+      "id": "class:app.models.user.User",
+      "kind": "class",
+      "label": "User",
+      "path": "app/models/user.py",
+      "parent": "file:app/models/user.py",
+      "line": 1
+    },
+    {
+      "id": "func:app.models.user.User.find",
+      "kind": "function",
+      "label": "find()",
+      "path": "app/models/user.py",
+      "parent": "class:app.models.user.User",
+      "line": 3
+    },
+    {
+      "id": "class:app.services.user_service.UserService",
+      "kind": "class",
+      "label": "UserService",
+      "path": "app/services/user_service.py",
+      "parent": "file:app/services/user_service.py",
+      "line": 4
+    },
+    {
+      "id": "func:app.services.user_service.UserService.load",
+      "kind": "function",
+      "label": "load()",
+      "path": "app/services/user_service.py",
+      "parent": "class:app.services.user_service.UserService",
+      "line": 5
+    },
+    {
+      "id": "func:app.services.user_service.get_user",
+      "kind": "function",
+      "label": "get_user()",
+      "path": "app/services/user_service.py",
+      "parent": "file:app/services/user_service.py",
+      "line": 9
+    },
+    {
+      "id": "lib:json",
+      "kind": "library",
+      "label": "json",
+      "path": "json",
+      "parent": "",
+      "line": 0
+    },
+    {
+      "id": "lib:builtins",
+      "kind": "library",
+      "label": "builtins",
+      "path": "builtins",
+      "parent": "",
+      "line": 0
+    },
+    {
+      "id": "unresolved:service.load",
+      "kind": "unresolved",
+      "label": "service.load",
+      "path": "",
+      "parent": "",
+      "line": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge:1",
+      "kind": "import",
+      "source": "file:app/main.py",
+      "target": "lib:json",
+      "label": "json",
+      "unresolved": false
+    },
+    {
+      "id": "edge:2",
+      "kind": "import",
+      "source": "file:app/main.py",
+      "target": "file:app/services/user_service.py",
+      "label": "app.services.user_service",
+      "unresolved": false
+    },
+    {
+      "id": "edge:3",
+      "kind": "import",
+      "source": "file:app/services/user_service.py",
+      "target": "file:app/models/user.py",
+      "label": "app.models.user",
+      "unresolved": false
+    },
+    {
+      "id": "edge:4",
+      "kind": "call",
+      "source": "func:app.main.handler",
+      "target": "class:app.services.user_service.UserService",
+      "label": "UserService",
+      "unresolved": false
+    },
+    {
+      "id": "edge:5",
+      "kind": "call",
+      "source": "func:app.main.handler",
+      "target": "func:app.main.validate_request",
+      "label": "validate_request",
+      "unresolved": false
+    },
+    {
+      "id": "edge:6",
+      "kind": "call",
+      "source": "func:app.main.handler",
+      "target": "func:app.services.user_service.get_user",
+      "label": "get_user",
+      "unresolved": false
+    },
+    {
+      "id": "edge:7",
+      "kind": "call",
+      "source": "func:app.main.handler",
+      "target": "lib:json",
+      "label": "json.dumps",
+      "unresolved": false
+    },
+    {
+      "id": "edge:8",
+      "kind": "call",
+      "source": "func:app.main.validate_request",
+      "target": "lib:builtins",
+      "label": "ValueError",
+      "unresolved": false
+    },
+    {
+      "id": "edge:9",
+      "kind": "call",
+      "source": "func:app.services.user_service.UserService.load",
+      "target": "func:app.models.user.User.find",
+      "label": "User.find",
+      "unresolved": false
+    },
+    {
+      "id": "edge:10",
+      "kind": "call",
+      "source": "func:app.services.user_service.get_user",
+      "target": "class:app.services.user_service.UserService",
+      "label": "UserService",
+      "unresolved": false
+    },
+    {
+      "id": "edge:11",
+      "kind": "call",
+      "source": "func:app.services.user_service.get_user",
+      "target": "unresolved:service.load",
+      "label": "service.load",
+      "unresolved": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+viewer/node_modules/
+
+build/
+viewer/dist/
+packages/*/dist/
+
+.npm-cache/
+*.tsbuildinfo
+
+.DS_Store
+*.log
